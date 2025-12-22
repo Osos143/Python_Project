@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import Dict
 
-# Test 1
+# Class to represent an item in inventory
 @dataclass
 class Item:
     name: str
